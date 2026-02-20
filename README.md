@@ -71,6 +71,8 @@ latam-challenge/
 
 The following diagram illustrates the dependency flow between modules following Hexagonal Architecture principles:
 
+## Package Diagram
+
 ![Package Diagram](docs/images/package-diagram.png)
 
 ---
