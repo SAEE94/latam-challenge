@@ -71,4 +71,9 @@ public class UserController {
         deleteUserUseCase.delete(id);
         return ResponseEntity.noContent().build();
     }
+
+    @GetMapping("/{id}")
+    public UserResponse findById(@PathVariable UUID id) throws UserNotFoundException {
+        return UserResponse.from(getUserUseCase.findById(id));
+    }
 }

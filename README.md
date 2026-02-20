@@ -182,10 +182,9 @@ src/main/resources/application.yml
 
 Environment variables:
 
-- SPRING_DATASOURCE_URL
-- SPRING_DATASOURCE_USERNAME
-- SPRING_DATASOURCE_PASSWORD
-- SPRING_PROFILES_ACTIVE
+- DB_URL
+- DB_USERNAME
+- DB_PASSWORD
 
 ---
 
