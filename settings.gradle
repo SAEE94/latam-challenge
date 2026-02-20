@@ -1,0 +1,6 @@
+rootProject.name = 'user-service'
+include 'application'
+include 'domain'
+include 'infrastructure'
+include 'jpa-adapter'
+
